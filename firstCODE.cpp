@@ -5,7 +5,7 @@ int main() {
     char op;
     double num1, num2;
 
-    cout << "===== Simple Calculator =====" << endl;
+    cout << "====== Simple Calculator ======" << endl;
     cout << "Enter first number: ";
     cin >> num1;
 
